@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="WHF Shoot" />
+  <meta name="theme-color" content="#254f38" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+  <title>WHF Shoot</title>
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand"><img src="./icon.svg" alt="" /><div><h1>WHF Shoot</h1><p id="season-label">2026 Season</p></div></div>
+    <div class="header-total"><span>Total shot</span><strong id="header-total-shot">0 birds</strong></div>
+  </header>
+
+  <main>
+    <section id="page-summary" class="page active">
+      <div class="page-heading"><div><p class="eyebrow">WITHAM HALL FARM</p><h2>Season summary</h2></div><span class="season-chip" id="summary-season">2026 Season</span></div>
+      <div class="summary-grid">
+        <article class="summary-card"><span>Budget</span><strong id="summary-budget">£0.00</strong></article>
+        <article class="summary-card"><span>Total expenses</span><strong id="summary-expenses">£0.00</strong></article>
+        <article class="summary-card"><span>Remaining budget</span><strong id="summary-remaining">£0.00</strong></article>
+        <article class="summary-card"><span>Pheasants shot</span><strong id="summary-pheasants">0</strong></article>
+        <article class="summary-card"><span>Ducks shot</span><strong id="summary-ducks">0</strong></article>
+      </div>
+      <section class="panel"><h3>Season progress</h3><p id="summary-progress">0 of 8 shoot days have a date.</p><div class="progress-track"><span id="progress-bar"></span></div></section>
+    </section>
+
+    <section id="page-budget" class="page">
+      <div class="page-heading"><div><p class="eyebrow">2026 SEASON</p><h2>Budget &amp; Expenses</h2></div></div>
+      <section class="panel budget-overview">
+        <div class="field"><label for="budget-input">Budget (£)</label><input id="budget-input" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0.00" /></div>
+        <div class="total-box"><span>Total expenses</span><strong id="expenses-total">£0.00</strong></div>
+      </section>
+      <section class="panel">
+        <h3>Add expense</h3>
+        <form id="expense-form" class="expense-form">
+          <div class="field"><label for="expense-category">Category</label><select id="expense-category" required></select></div>
+          <div class="field"><label for="expense-amount">Amount (£)</label><input id="expense-amount" type="number" min="0.01" step="0.01" inputmode="decimal" required placeholder="0.00" /></div>
+          <div class="field field-wide"><label for="expense-note">Note <span>(optional)</span></label><input id="expense-note" type="text" maxlength="80" placeholder="What was this for?" /></div>
+          <button type="submit" class="btn">Add expense</button>
+        </form>
+      </section>
+      <section class="panel"><div class="section-title"><h3>Expenses</h3><span id="expense-count">0 entries</span></div><div id="expense-list" class="expense-list"></div></section>
+    </section>
+
+    <section id="page-shoot-days" class="page">
+      <div class="page-heading"><div><p class="eyebrow">2026 SEASON</p><h2>Shoot Days</h2></div><p class="page-note">Enter each date and the bag for that day.</p></div>
+      <div id="shoot-day-list" class="shoot-day-list"></div>
+    </section>
+
+    <section id="page-history" class="page">
+      <div class="page-heading"><div><p class="eyebrow">ARCHIVE</p><h2>Season History</h2></div></div>
+      <section class="panel new-season-panel"><div><h3>Start a new season</h3><p>The current season will be permanently saved to history and the working screens will be reset.</p></div><button id="new-season-button" class="btn">New season</button></section>
+      <section class="panel"><div class="section-title"><h3>Completed seasons</h3><span id="history-count">0 seasons</span></div><div id="history-list" class="history-list"></div></section>
+    </section>
+  </main>
+
+  <nav class="tab-bar" aria-label="Primary navigation">
+    <button class="tab active" data-page="summary">Summary</button>
+    <button class="tab" data-page="budget">Budget</button>
+    <button class="tab" data-page="shoot-days">Shoot Days</button>
+    <button class="tab" data-page="history">History</button>
+  </nav>
+
+  <div id="modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal"><h2 id="modal-title">Start a new season?</h2><p id="modal-message"></p><div id="new-season-field" class="field"><label for="new-season-year">New season year</label><input id="new-season-year" type="number" min="2020" max="2100" inputmode="numeric" /></div><div class="modal-actions"><button id="modal-cancel" class="btn btn-secondary">Cancel</button><button id="modal-confirm" class="btn btn-danger">Save &amp; reset</button></div></div>
+  </div>
+  <div id="toast" class="toast hidden" role="status"></div>
+  <script src="./app.js"></script>
+</body>
+</html>

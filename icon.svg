@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title>WHF Shoot pheasant</title>
+  <rect width="512" height="512" rx="96" fill="#254f38"/>
+  <path d="M82 377c66-18 104-57 130-115 23-51 46-114 103-118 28-2 56 11 71 36 14 22 15 53 4 78-13 31-41 47-76 54-48 10-77 27-104 61H82z" fill="#b47a42"/>
+  <path d="M276 162c37-42 103-43 133-3 15 20 20 47 15 73-10-30-33-45-61-47-31-3-61 15-76 44l-34-27z" fill="#1b3036"/>
+  <path d="M334 163c24-31 71-20 91 8-18-3-39 3-54 18l-37-26z" fill="#d6a329"/>
+  <path d="M271 244c38 30 91 31 133 1-10 32-41 59-82 61-33 2-62-20-76-48l25-14z" fill="#6c4228"/>
+  <path d="M291 201c22-18 57-16 79 5-29-2-53 9-70 31l-21-18z" fill="#ead9a7"/>
+  <circle cx="350" cy="158" r="7" fill="#fff"/><circle cx="351" cy="159" r="3" fill="#17271b"/>
+  <path d="M401 198l55-17-48 36z" fill="#e1b54a"/>
+  <path d="M182 303c-39 11-75 35-107 70 46-20 90-24 126-13l-19-57z" fill="#7b4d2d"/>
+  <path d="M280 282c27 15 56 25 88 28-24 21-60 26-90 12l2-40z" fill="#2b6545"/>
+  <path d="M248 330c-4 45 4 76 27 102h-21c-17-28-24-62-19-99l13-3zm55-3c7 40 23 69 49 89h-26c-22-22-34-52-37-87l14-2z" fill="#d9b073"/>
+  <path d="M229 142c-19 9-36 28-40 50 20-13 42-17 65-13-7-20-15-30-25-37z" fill="#c93d32"/>
+  <text x="256" y="468" text-anchor="middle" font-family="Arial, sans-serif" font-size="37" font-weight="700" fill="#fff">WHF SHOOT</text>
+</svg>

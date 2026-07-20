@@ -1,0 +1,18 @@
+{
+  "name": "WHF Shoot",
+  "short_name": "WHF Shoot",
+  "description": "Offline season, budget and shoot-day tracking for Witham Hall Farm.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#e8f1e9",
+  "theme_color": "#254f38",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
